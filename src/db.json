@@ -1,0 +1,40 @@
+{
+  "sales": [
+    {
+      "id": 1,
+      "customer": "Joythi",
+      "product": "Laptop",
+      "amount": 50000,
+      "date": "2025-08-01"
+    },
+    {
+        "id": 2,
+      "customer": "kowsi",
+      "product": "mouse",
+      "amount": 5000,
+      "date": "2025-08-02"
+    },
+    {
+        "id": 3,
+      "customer": "bala",
+      "product": "keyboard",
+      "amount": 55000,
+      "date": "2025-08-03"
+    },
+    {
+       "id": 4,
+      "customer": "sandi",
+      "product": "mouse",
+      "amount": 500,
+      "date": "2025-08-08"
+    },
+    {
+       "id": 5,
+      "customer": "rakshitha",
+      "product": "Ups",
+      "amount": 70000,
+      "date": "2025-08-11"
+    }
+
+  ]
+}

@@ -1,0 +1,7 @@
+<form [formGroup]="salesForm" (ngSubmit)="onSubmit()">
+  <input formControlName="customerName" placeholder="Customer Name">
+  <input formControlName="product" placeholder="Product">
+  <input formControlName="amount" placeholder="Amount" type="number">
+  <input formControlName="date" placeholder="Date" type="date">
+  <button type="submit">Add Sale</button>
+</form>
